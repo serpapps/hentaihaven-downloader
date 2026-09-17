@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Downloader for HentaiHaven</title>
+    <script src="site-config.js"></script>
+    <style id="serp-auth-boot-css">#activationSection{display:none !important;} #activationSection[data-serp-auth-ui="1"]{display:block !important;}</style>
+    <script type="module" src="auth.js"></script>
+    <script type="module" crossorigin src="popup.js"></script>
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/popup-enhanced.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Video Downloader for HentaiHaven</h1>
+              </div>
+
+      
+      <div id="activationSection" class="activation-section"></div>
+
+      <div id="mainContent" class="main-content hidden">
+        <div id="loading" class="loading">
+          <div class="spinner"></div>
+          <p>Detecting video...</p>
+        </div>
+
+        <div id="error" class="error hidden">
+          <p class="error-message"></p>
+        </div>
+
+      <div id="video-info" class="video-info hidden">
+        <div class="video-card">
+          <div class="video-thumbnail-container">
+            <img id="thumbnail" class="video-thumbnail-image" src="" alt="Video thumbnail">
+            <div class="thumbnail-placeholder" id="thumbnail-placeholder">
+              <div class="placeholder-content">
+                <div class="placeholder-icon">&#x1F3AC;</div>
+                <div class="placeholder-text">No preview yet</div>
+              </div>
+            </div>
+            <div class="video-duration-badge" id="duration-badge"></div>
+          </div>
+
+          <div class="video-content">
+            <h2 id="video-title" class="video-title">Activate Video Downloader for HentaiHaven</h2>
+            <div class="video-metadata">
+              <div class="metadata-row">
+                <span class="metadata-label">Duration</span>
+                <span id="video-duration" class="metadata-value"></span>
+              </div>
+            </div>
+            <div class="quality-section download-section">
+              <label for="quality-select">Choose Quality:</label>
+              <select id="quality-select" class="quality-select">
+                <option value="">Loading formats...</option>
+              </select>
+
+              <button id="download-btn" class="download-btn">
+                <span class="btn-text">Download Video</span>
+                <span class="btn-icon">&darr;</span>
+              </button>
+
+              <div id="download-progress" class="progress-container hidden">
+                <div class="progress-bar">
+                  <div class="progress-fill"></div>
+                </div>
+                <div class="progress-info">
+                  <span class="progress-text">Preparing download...</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+      <script defer src="auth-ui.js"></script>
+    <script defer src="trial-banner.js"></script>
+    <script defer src="update-notifier.js"></script>
+</body>
+</html>
+
+
+
+
+
